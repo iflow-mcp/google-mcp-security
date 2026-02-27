@@ -1,5 +1,5 @@
 [project]
-name = "google-secops-mcp"
+name = "iflow-mcp_google-secops-mcp"
 version = "0.6.0"
 description = "Google SecOps MCP server"
 readme = "README.md"
